@@ -61,7 +61,7 @@
     "lay-roll-embedded-images": false,
     "lay-roll-embedded-images-svg": false,
     "lay-roll-images-in-spine": false,
-    "lay-roll-images-mixed": true,
+    "lay-roll-images-mixed": false,
     "lay-viewport-meta-prop": true,
     "mol-audio": true,
     "mol-audio-exceeding-clipend": true,
